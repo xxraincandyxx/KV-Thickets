@@ -186,12 +186,15 @@ The benchmark harness and weight-space baseline are outside this repository.
 
 ## Citation
 
+*Accepted to ICLR 2027 (to appear). Submitted to arXiv and currently under review.*
+
 ```bibtex
 @inproceedings{wu2027kvthickets,
   title     = {{KV} Thickets: Task Experts from Random Prefix-Cache Perturbations},
   author    = {Wu, Liyao and Tao, Gutao and Zhang, Ruixuan and Cao, Daming and
                Liu, Chonghan and Zheng, Jiahao and Gao, Chongyang and Qiao, Yiguo and Yang, Xu},
   booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+  year      = {2027},
+  note      = {Accepted to ICLR 2027 (to appear); submitted to arXiv, under review}
 }
 ```
